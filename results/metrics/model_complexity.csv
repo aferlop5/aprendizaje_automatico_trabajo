@@ -1,0 +1,6 @@
+model,parameters,trainable,non_trainable,input,output,gradcam_layer
+ResNet50,23597957,23544837,53120.0,"(None, 224, 224, 3)","(None, 5)",conv5_block3_3_conv
+EfficientNetB3,10791220,10703917,87303.0,"(None, 224, 224, 3)","(None, 5)",top_conv
+LSE-CNN3,455333,455333,0.0,"(None, 224, 224, 3)","(None, 5)",lse_conv5
+InceptionV3,21813029,21778597,34432.0,"(None, 224, 224, 3)","(None, 5)",conv2d_93
+Xception,20871725,20817197,54528.0,"(None, 224, 224, 3)","(None, 5)",block14_sepconv2

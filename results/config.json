@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 16,
+  "epochs": 50,
+  "learning_rate": 0.001,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "class_names": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U"
+  ],
+  "num_classes": 5,
+  "force_retrain": false,
+  "run_training": false,
+  "python": "3.12.3",
+  "tensorflow": "2.21.0",
+  "numpy": "2.2.6",
+  "pandas": "3.1.1",
+  "project_root": "/home/aferlop05/universidad/cuarto/aprendizaje_automatico/trabajo",
+  "performance": {
+    "mixed_precision": true,
+    "xla": true,
+    "steps_per_execution": 32,
+    "cache_resized_data": "auto",
+    "cache_min_ram_gb": 48,
+    "prefetch_to_gpu": false,
+    "hardware": {
+      "cpu_logical": 24,
+      "cpu_physical": 24,
+      "ram_gb": 31.04277801513672,
+      "gpu_count": 0,
+      "gpu_names": [],
+      "nvidia_smi": [
+        "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 580.178.04"
+      ],
+      "mixed_precision": false,
+      "xla": true,
+      "cache_resized_data": false
+    }
+  },
+  "dataset_signature": "bfdecc86678d8ef3bf6b5e2e3e82f79d49973789edb1dae6fc40b2f6149d723f",
+  "split_signature": "8454272dff560f58e68fb04ccb1c2b3ff4279a383c9c24ac06877a0be6605d65",
+  "run_signature": "08b512333750328a2b2e47f75a16526908b001359ab0474179d0ceb7dd0f3d67"
+}
