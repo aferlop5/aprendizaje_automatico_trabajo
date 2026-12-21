@@ -1,6 +1,8 @@
 # En Linux con NVIDIA, el extra oficial instala las dependencias CUDA de TensorFlow.
 tensorflow[and-cuda]>=2.21
 numpy>=1.26,<2.3
+opencv-python>=4.10
+mediapipe>=0.10.20
 pandas>=2.2
 scikit-learn>=1.5
 matplotlib>=3.8

@@ -1,0 +1,16 @@
+{
+  "architecture": "Xception",
+  "selected_by": "validation_f1_macro",
+  "classes": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "run_signature": "608a2e32f358aafa74a318f7fc3b701f15ef8fc35c6c1f47c2aa3c21973cac42"
+}

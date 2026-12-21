@@ -6,6 +6,7 @@ Proyecto de aprendizaje automático para clasificar imágenes de cinco vocales d
 
 - `scripts/comparativa_cnn.ipynb`: notebook principal del proyecto.
 - `results/`: configuraciones, divisiones del conjunto de datos, métricas y figuras generadas.
+- `realtime_vocal_detector/`: código del detector de vocales en tiempo real y configuración del modelo.
 - `requirements.txt`: dependencias de Python.
 
 ## Flujo del notebook
@@ -40,6 +41,22 @@ jupyter lab scripts/comparativa_cnn.ipynb
 ```
 
 Los resultados incluidos en `results/` corresponden a las ejecuciones y configuraciones guardadas durante el desarrollo del proyecto.
+
+## Detector en tiempo real
+
+El script `realtime_vocal_detector/realtime_vocal_detector.py` permite clasificar vocales LSE usando la webcam y MediaPipe para localizar la mano.
+
+Modos disponibles:
+
+```bash
+python realtime_vocal_detector/realtime_vocal_detector.py --mode mediapipe
+python realtime_vocal_detector/realtime_vocal_detector.py --mode manual_roi --roi-size 500
+python realtime_vocal_detector/realtime_vocal_detector.py --mode full_frame
+```
+
+El modo `mediapipe` necesita disponer localmente de los archivos binarios del modelo entrenado y del asset `hand_landmarker.task`. Estos archivos no se incluyen en este repositorio.
+
+Pulsa `S` para guardar un caso de depuración y `Q` o `ESC` para cerrar la aplicación.
 
 ## Clases y configuración principal
 
