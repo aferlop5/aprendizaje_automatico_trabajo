@@ -54,7 +54,7 @@ python realtime_vocal_detector/realtime_vocal_detector.py --mode manual_roi --ro
 python realtime_vocal_detector/realtime_vocal_detector.py --mode full_frame
 ```
 
-El modo `mediapipe` necesita disponer localmente de los archivos binarios del modelo entrenado y del asset `hand_landmarker.task`. Estos archivos no se incluyen en este repositorio.
+El repositorio incluye el checkpoint `realtime_vocal_detector/best_model.keras` y el asset `realtime_vocal_detector/models/hand_landmarker.task`. El checkpoint se gestiona mediante Git LFS.
 
 Pulsa `S` para guardar un caso de depuración y `Q` o `ESC` para cerrar la aplicación.
 
